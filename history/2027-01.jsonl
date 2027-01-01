@@ -1,1 +1,2 @@
 {"ts": "2027-01-01T07:53:17Z", "mode": "schedule", "trigger": "schedule", "duration": 183.1, "run_id": "53107401961", "accounts": [{"alias": "E5-主帳號", "token_ok": true, "rotated": true, "ok": 11, "warn": 0, "fail": 0, "total": 11, "duration": 183.1, "token_error": "", "fails": []}]}
+{"ts": "2027-01-01T21:26:20Z", "mode": "schedule", "trigger": "schedule", "duration": 119.2, "run_id": "53201348899", "accounts": [{"alias": "E5-主帳號", "token_ok": true, "rotated": true, "ok": 10, "warn": 0, "fail": 0, "total": 10, "duration": 119.2, "token_error": "", "fails": []}]}
